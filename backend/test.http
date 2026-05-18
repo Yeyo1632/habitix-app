@@ -1,0 +1,13 @@
+GET http://localhost:5000
+###
+GET http://localhost:5000/api/habits
+###
+POST http://localhost:5000/api/habits
+Content-Type: application/json
+
+{
+  "name": "Leer 20 páginas",
+  "target": "Lectura diaria",
+  "icon": "📚"
+}
+
